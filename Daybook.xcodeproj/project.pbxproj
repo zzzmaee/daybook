@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		073A32F43257CC066598CAB3 /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = D945067499C8B11C2BE79484 /* Library.swift */; };
+		19101205BE45F16847E4D802 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0A7789735474654DF82E897 /* AppStore.swift */; };
+		1A16FA8D7E5343C9E4F5FE58 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC058627DA7DEBEB8278C143 /* TodayView.swift */; };
+		2102B052EDD2F072DD6FCA75 /* ReadingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA26BE5C544BACBBE542937 /* ReadingViews.swift */; };
+		2277D405E4ED69EF60C5A74F /* pairs.json in Resources */ = {isa = PBXBuildFile; fileRef = 380AB21EE09AC2ADA1636DB8 /* pairs.json */; };
+		2318DF12368F26BFDD413E30 /* PracticeViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B129A97174E6DB0A529D4AFE /* PracticeViews.swift */; };
+		235D942FA9F61E5786CD3315 /* grammar.json in Resources */ = {isa = PBXBuildFile; fileRef = DF75D80984E1895CAD9C47AB /* grammar.json */; };
+		347CA6999AA8D27CCAB9A413 /* StatsSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DAB15AE19B825965B49CB80 /* StatsSettings.swift */; };
+		379225F0FE9F60745D13BE80 /* Study.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E6B5B4FD1605D957E7AE8AD /* Study.swift */; };
+		3CE9E92A18EC61DAA21A6072 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F0C612EF37DEF6456204642 /* Theme.swift */; };
+		5DAF8A3AE381C1D643AD0A1B /* WordsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3752919E72EB9C7176AFA5CF /* WordsViews.swift */; };
+		602C0EB09B99F7BABD4B4EE3 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10D913D6353CD73E05FC52EE /* ReviewView.swift */; };
+		6595CE2D36BE19121E1ACC1A /* words.json in Resources */ = {isa = PBXBuildFile; fileRef = B9453E277F0E3AFF0B8FF965 /* words.json */; };
+		6619DF31523D18569976D99C /* DaybookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54F51403555F9FEF8A7A05AC /* DaybookApp.swift */; };
+		6E5CB05F77B5EE4AA0FDB806 /* FeedParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 971024A118314A499696C2C6 /* FeedParser.swift */; };
+		75C6728DEA3C34A40B176E6A /* glossary.json in Resources */ = {isa = PBXBuildFile; fileRef = 8EAE06EE90A2F55AA38D921D /* glossary.json */; };
+		82BC3A8B6E11D6F284451869 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68A93ACCA63D14732F84E905 /* Player.swift */; };
+		87CBB78E032AD3885BEA0647 /* Daybook.icon in Resources */ = {isa = PBXBuildFile; fileRef = 796B1D9AA276E7C6D062419C /* Daybook.icon */; };
+		911BC2F56E74E97198637923 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB494AA824F317C18E7496C9 /* AudioPlayer.swift */; };
+		92BD27EEFD8E8B17905318D6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 60FA72A05281DB7609019B18 /* Assets.xcassets */; };
+		A170C082FCABC56417C4CB2A /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD6855148194F987AA607B30 /* Glass.swift */; };
+		A6092BD04FAD06B5C21B18A5 /* placement.json in Resources */ = {isa = PBXBuildFile; fileRef = 1D0C1544A13AE12269482C23 /* placement.json */; };
+		B75EA2423D5645EE07DF4D17 /* feeds.json in Resources */ = {isa = PBXBuildFile; fileRef = 95F51329664A034E832B21CF /* feeds.json */; };
+		BC210334691063859227C701 /* stories.json in Resources */ = {isa = PBXBuildFile; fileRef = 14B98D70A858CB410964019F /* stories.json */; };
+		BD22E2D13AA3F8A74FB3DA17 /* sources.json in Resources */ = {isa = PBXBuildFile; fileRef = 19B4AA37BB8829C19B2725A7 /* sources.json */; };
+		C98542E7E36B8E8D63F8C162 /* FSRS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05EFC07228968EBE95330410 /* FSRS.swift */; };
+		D8EE32C5D9F7C06C6DF153D6 /* speaking.json in Resources */ = {isa = PBXBuildFile; fileRef = A350B463DF24CE83D116B394 /* speaking.json */; };
+		D91E17A40DFAB182B221E759 /* Speaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1061AE62B9E66C10173BD74 /* Speaker.swift */; };
+		E4DA34BDD9E2B311E2265136 /* ListenViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375AC0DDE64BBB1E32C40748 /* ListenViews.swift */; };
+		EE1D18F233A18F8FE7380174 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A9357E796B1FEE3F2E57DD5 /* Models.swift */; };
+		F501B0E0193003655F5FC65D /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99434C7AC70C96032DC63112 /* Services.swift */; };
+		F582CFBCD23764583C58DAD8 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F1E78C8D314FA5F09F443D9 /* Recorder.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05EFC07228968EBE95330410 /* FSRS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FSRS.swift; sourceTree = "<group>"; };
+		10D913D6353CD73E05FC52EE /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
+		14B98D70A858CB410964019F /* stories.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = stories.json; sourceTree = "<group>"; };
+		19B4AA37BB8829C19B2725A7 /* sources.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = sources.json; sourceTree = "<group>"; };
+		1D0C1544A13AE12269482C23 /* placement.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = placement.json; sourceTree = "<group>"; };
+		1F0C612EF37DEF6456204642 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		2CA26BE5C544BACBBE542937 /* ReadingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingViews.swift; sourceTree = "<group>"; };
+		2DAB15AE19B825965B49CB80 /* StatsSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsSettings.swift; sourceTree = "<group>"; };
+		2E6B5B4FD1605D957E7AE8AD /* Study.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Study.swift; sourceTree = "<group>"; };
+		3752919E72EB9C7176AFA5CF /* WordsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordsViews.swift; sourceTree = "<group>"; };
+		375AC0DDE64BBB1E32C40748 /* ListenViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListenViews.swift; sourceTree = "<group>"; };
+		380AB21EE09AC2ADA1636DB8 /* pairs.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = pairs.json; sourceTree = "<group>"; };
+		4F1E78C8D314FA5F09F443D9 /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		54F51403555F9FEF8A7A05AC /* DaybookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaybookApp.swift; sourceTree = "<group>"; };
+		5A9357E796B1FEE3F2E57DD5 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		60FA72A05281DB7609019B18 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		68A93ACCA63D14732F84E905 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		707A1B8AA6F495C9BF6658C2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		796B1D9AA276E7C6D062419C /* Daybook.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = Daybook.icon; sourceTree = "<group>"; };
+		8EAE06EE90A2F55AA38D921D /* glossary.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = glossary.json; sourceTree = "<group>"; };
+		95F51329664A034E832B21CF /* feeds.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = feeds.json; sourceTree = "<group>"; };
+		971024A118314A499696C2C6 /* FeedParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedParser.swift; sourceTree = "<group>"; };
+		99434C7AC70C96032DC63112 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		A350B463DF24CE83D116B394 /* speaking.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = speaking.json; sourceTree = "<group>"; };
+		B129A97174E6DB0A529D4AFE /* PracticeViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeViews.swift; sourceTree = "<group>"; };
+		B9453E277F0E3AFF0B8FF965 /* words.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = words.json; sourceTree = "<group>"; };
+		D0A7789735474654DF82E897 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		D2A57DC1D883FD21FB995169 /* Daybook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Daybook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D945067499C8B11C2BE79484 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		DF75D80984E1895CAD9C47AB /* grammar.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = grammar.json; sourceTree = "<group>"; };
+		E1061AE62B9E66C10173BD74 /* Speaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Speaker.swift; sourceTree = "<group>"; };
+		FB494AA824F317C18E7496C9 /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		FC058627DA7DEBEB8278C143 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		FD6855148194F987AA607B30 /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glass.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8F51EF3B9040A527832BEBBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2A15A23C9D7A956D90DEAE3C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				60FA72A05281DB7609019B18 /* Assets.xcassets */,
+				796B1D9AA276E7C6D062419C /* Daybook.icon */,
+				95F51329664A034E832B21CF /* feeds.json */,
+				8EAE06EE90A2F55AA38D921D /* glossary.json */,
+				DF75D80984E1895CAD9C47AB /* grammar.json */,
+				380AB21EE09AC2ADA1636DB8 /* pairs.json */,
+				1D0C1544A13AE12269482C23 /* placement.json */,
+				19B4AA37BB8829C19B2725A7 /* sources.json */,
+				A350B463DF24CE83D116B394 /* speaking.json */,
+				14B98D70A858CB410964019F /* stories.json */,
+				B9453E277F0E3AFF0B8FF965 /* words.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		30BAE363BF904CFF4BA52B3A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				54F51403555F9FEF8A7A05AC /* DaybookApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5624E3F01804C9A0FC687E23 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D0A7789735474654DF82E897 /* AppStore.swift */,
+				FB494AA824F317C18E7496C9 /* AudioPlayer.swift */,
+				05EFC07228968EBE95330410 /* FSRS.swift */,
+				971024A118314A499696C2C6 /* FeedParser.swift */,
+				D945067499C8B11C2BE79484 /* Library.swift */,
+				5A9357E796B1FEE3F2E57DD5 /* Models.swift */,
+				4F1E78C8D314FA5F09F443D9 /* Recorder.swift */,
+				99434C7AC70C96032DC63112 /* Services.swift */,
+				E1061AE62B9E66C10173BD74 /* Speaker.swift */,
+				2E6B5B4FD1605D957E7AE8AD /* Study.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		63A9F0EA7BB98050796B649E = {
+			isa = PBXGroup;
+			children = (
+				FAD58DE7366495DB4650CFEF /* Daybook */,
+				D6E4A9B6646C62FC48BAA6DD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		811C888878047616F2377645 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				FD6855148194F987AA607B30 /* Glass.swift */,
+				375AC0DDE64BBB1E32C40748 /* ListenViews.swift */,
+				68A93ACCA63D14732F84E905 /* Player.swift */,
+				B129A97174E6DB0A529D4AFE /* PracticeViews.swift */,
+				2CA26BE5C544BACBBE542937 /* ReadingViews.swift */,
+				10D913D6353CD73E05FC52EE /* ReviewView.swift */,
+				2DAB15AE19B825965B49CB80 /* StatsSettings.swift */,
+				1F0C612EF37DEF6456204642 /* Theme.swift */,
+				FC058627DA7DEBEB8278C143 /* TodayView.swift */,
+				3752919E72EB9C7176AFA5CF /* WordsViews.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		D6E4A9B6646C62FC48BAA6DD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2A57DC1D883FD21FB995169 /* Daybook.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FAD58DE7366495DB4650CFEF /* Daybook */ = {
+			isa = PBXGroup;
+			children = (
+				30BAE363BF904CFF4BA52B3A /* App */,
+				5624E3F01804C9A0FC687E23 /* Core */,
+				811C888878047616F2377645 /* UI */,
+				2A15A23C9D7A956D90DEAE3C /* Resources */,
+				707A1B8AA6F495C9BF6658C2 /* Info.plist */,
+			);
+			path = Daybook;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* Daybook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD5B959833E219C36151D647 /* Build configuration list for PBXNativeTarget "Daybook" */;
+			buildPhases = (
+				25D902C24283AB8CFBAC54DF /* Sources */,
+				8F51EF3B9040A527832BEBBA /* Frameworks */,
+				9B207167E5381C47682C6B4F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Daybook;
+			productName = Daybook;
+			productReference = D2A57DC1D883FD21FB995169 /* Daybook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1530;
+				LastUpgradeCheck = 1530;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.3;
+					};
+				};
+			};
+			buildConfigurationList = 2CA666E9AB7FD185F98B8152 /* Build configuration list for PBXProject "Daybook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				Base,
+			);
+			mainGroup = 63A9F0EA7BB98050796B649E;
+			productRefGroup = D6E4A9B6646C62FC48BAA6DD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* Daybook */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9B207167E5381C47682C6B4F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92BD27EEFD8E8B17905318D6 /* Assets.xcassets in Resources */,
+				87CBB78E032AD3885BEA0647 /* Daybook.icon in Resources */,
+				B75EA2423D5645EE07DF4D17 /* feeds.json in Resources */,
+				75C6728DEA3C34A40B176E6A /* glossary.json in Resources */,
+				235D942FA9F61E5786CD3315 /* grammar.json in Resources */,
+				2277D405E4ED69EF60C5A74F /* pairs.json in Resources */,
+				A6092BD04FAD06B5C21B18A5 /* placement.json in Resources */,
+				BD22E2D13AA3F8A74FB3DA17 /* sources.json in Resources */,
+				D8EE32C5D9F7C06C6DF153D6 /* speaking.json in Resources */,
+				BC210334691063859227C701 /* stories.json in Resources */,
+				6595CE2D36BE19121E1ACC1A /* words.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25D902C24283AB8CFBAC54DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6619DF31523D18569976D99C /* DaybookApp.swift in Sources */,
+				19101205BE45F16847E4D802 /* AppStore.swift in Sources */,
+				911BC2F56E74E97198637923 /* AudioPlayer.swift in Sources */,
+				C98542E7E36B8E8D63F8C162 /* FSRS.swift in Sources */,
+				6E5CB05F77B5EE4AA0FDB806 /* FeedParser.swift in Sources */,
+				073A32F43257CC066598CAB3 /* Library.swift in Sources */,
+				EE1D18F233A18F8FE7380174 /* Models.swift in Sources */,
+				F582CFBCD23764583C58DAD8 /* Recorder.swift in Sources */,
+				F501B0E0193003655F5FC65D /* Services.swift in Sources */,
+				D91E17A40DFAB182B221E759 /* Speaker.swift in Sources */,
+				379225F0FE9F60745D13BE80 /* Study.swift in Sources */,
+				A170C082FCABC56417C4CB2A /* Glass.swift in Sources */,
+				E4DA34BDD9E2B311E2265136 /* ListenViews.swift in Sources */,
+				82BC3A8B6E11D6F284451869 /* Player.swift in Sources */,
+				2318DF12368F26BFDD413E30 /* PracticeViews.swift in Sources */,
+				2102B052EDD2F072DD6FCA75 /* ReadingViews.swift in Sources */,
+				602C0EB09B99F7BABD4B4EE3 /* ReviewView.swift in Sources */,
+				347CA6999AA8D27CCAB9A413 /* StatsSettings.swift in Sources */,
+				3CE9E92A18EC61DAA21A6072 /* Theme.swift in Sources */,
+				1A16FA8D7E5343C9E4F5FE58 /* TodayView.swift in Sources */,
+				5DAF8A3AE381C1D643AD0A1B /* WordsViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		626726E60BD1215F36719A30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Daybook;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P3TD4HMRPZ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Daybook/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daybook.english;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		64E1E1CBE1CA8E88EF3A838A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B69466B536F8CE43B6356EC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E7D707A26E7F7B6FF52C489C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = Daybook;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P3TD4HMRPZ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Daybook/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daybook.english;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CA666E9AB7FD185F98B8152 /* Build configuration list for PBXProject "Daybook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B69466B536F8CE43B6356EC1 /* Debug */,
+				64E1E1CBE1CA8E88EF3A838A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD5B959833E219C36151D647 /* Build configuration list for PBXNativeTarget "Daybook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				626726E60BD1215F36719A30 /* Debug */,
+				E7D707A26E7F7B6FF52C489C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

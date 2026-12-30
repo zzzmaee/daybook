@@ -1,0 +1,45 @@
+{
+  "fill": {
+    "automatic-gradient": "srgb:0.05490,0.45000,0.35500,1.00000"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "letters.svg",
+          "name": "letters"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.4
+      }
+    },
+    {
+      "layers": [
+        {
+          "image-name": "marker.svg",
+          "name": "marker"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.4
+      }
+    }
+  ],
+  "supported-platforms": {
+    "circles": [
+      "watchOS"
+    ],
+    "squares": "shared"
+  }
+}
